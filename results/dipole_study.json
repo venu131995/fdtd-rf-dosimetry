@@ -1,5 +1,33 @@
 [
  {
+  "dx_mm": 5.0,
+  "cells": 335160,
+  "steps": 2331,
+  "Z_in": [
+   50.523237180157984,
+   -20.54147904531151
+  ],
+  "P_acc_per_V2": 0.00852499821526872,
+  "psSAR_1g": 9.725844923843567,
+  "cube_1g_mm": 10.0,
+  "psSAR_10g": 6.534419744980574,
+  "cube_10g_mm": 20.0,
+  "peak_sar": 11.901334991805712,
+  "power_balance": {
+   "accepted_W": 0.00852499821526872,
+   "absorbed_in_liquid_edges_W": 0.007280528943454054,
+   "absorbed_in_liquid_cell_centres_W": 0.00656781240048095,
+   "leaving_box_W": {
+    "pml_plus_3_cells": 0.0012243163123948988,
+    "pml_plus_6_cells": 0.001226797610288
+   },
+   "absorbed_fraction": 0.854021169226082,
+   "leaving_fraction": 0.14361484676936165,
+   "closure_rel": -0.0023639840045562854
+  },
+  "minutes": 1.956460984547933
+ },
+ {
   "dx_mm": 3.0,
   "cells": 1080264,
   "steps": 3885,
@@ -13,7 +41,20 @@
   "psSAR_10g": 6.868079847155756,
   "cube_10g_mm": 21.0,
   "peak_sar": 14.166883931109886,
-  "minutes": 14.938213356335957
+  "minutes": 14.938213356335957,
+  "power_balance": {
+   "accepted_W": 0.009910535376937252,
+   "absorbed_in_liquid_edges_W": 0.00846446156655264,
+   "absorbed_in_liquid_cell_centres_W": 0.00816417587095941,
+   "leaving_box_W": {
+    "pml_plus_3_cells": 0.0014326405371267311,
+    "pml_plus_6_cells": 0.0014333522505343328
+   },
+   "absorbed_fraction": 0.8540872157371273,
+   "leaving_fraction": 0.1445573304203747,
+   "closure_rel": -0.0013554538424980223
+  },
+  "power_balance_minutes": 7.297522485256195
  },
  {
   "dx_mm": 2.5,

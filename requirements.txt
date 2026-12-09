@@ -1,0 +1,4 @@
+# tested with numpy 2.2.5, scipy 1.18.1, pytest 9.1.1
+numpy>=1.24
+scipy>=1.10
+pytest>=7
